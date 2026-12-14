@@ -15,7 +15,8 @@ const tracks = [
     { source: 'youtube', id: 'yVK38X2ylFE', title: 'Haurraren Kanta', artist: 'Verde Prato', info: 'Veza Fernandez', number: '#7' },
     { source: 'youtube', id: 'dYmRnl_J9GI', title: 'Stella Maris', artist: 'Einstürzende Neubauten', info: 'Giulia Polenta', number: '#8' },
     { source: 'bandcamp', kind: 'track', id: '2894278031', title: 'Dychana', artist: 'Księżyc', height: 120, info: 'Natália Trejbalová', number: '#9' },
-    { source: 'youtube', id: 'XMslrXsu6Ag', title: 'Dle Yaman', artist: 'Melania Abovian', info: 'Annamaria Ajmone', number: '#10' }
+    { source: 'youtube', id: 'XMslrXsu6Ag', title: 'Dle Yaman', artist: 'Melania Abovian', info: 'Annamaria Ajmone', number: '#10' },
+    { source: 'bandcamp', kind: 'track', id: '2860702284', title: 'Recuerdos', artist: 'Murcof', height: 120, info: 'Sara Persico', number: '#11' }
 ];
 
 const listEl = document.getElementById('tracklist');
