@@ -153,6 +153,13 @@ if (calendar) {
                 heading.after(block);
             };
         });
+        // disclaimer when there are no upcoming dates left
+        if (!upcomingDates.querySelector(".cal-block")) {
+            const noDatesText = getLang === "en"
+                ? "More dates to be announced."
+                : "Nuove date presto in arrivo.";
+            upcomingDates.insertAdjacentHTML('beforeend', `<div class="cal-block"><p>${noDatesText}</p></div>`);
+        };
     };
 
     // window.addEventListener("scroll", () => {
