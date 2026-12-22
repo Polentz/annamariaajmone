@@ -26,6 +26,54 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/style-home.css">
     <link rel="stylesheet" href="assets/css/style-compilation.css">
+    <style>
+        .sidelist {
+            width: 15vw;
+            height: var(--doc-height);
+            position: fixed;
+            left: 30px;
+            top: 15vh;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            z-index: 5;
+        }
+
+        .sidelist li {
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .sidelist-items {
+            text-transform: uppercase;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        @media screen and (max-width: 915px) {
+
+            .page-title {
+                position: fixed;
+                top: 20px;
+                right: 20px;
+            }
+
+            .sidelist {
+                position: static;
+                padding: 0 20px;
+                width: 100%;
+                margin-bottom: 40px;
+            }
+
+            .compilation-grid {
+                margin: 15vh 0 0;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -114,13 +162,58 @@
                             target="_blank">Io ti ex-amo</a>
                     </li>
                     <li>#11 / brano suggerito da Sara Persico<br>
-                        <a href="https://mailchi.mp/5793c235529b/danza-moderna-storie-da-una-tana-10355218?e=ef7193c742"
-                            target="_blank">Bollettino</a>
+                        <a href="" target="_blank">Ascoltare la pietra</a>
                     </li>
                 </ul>
             </div>
         </div>
     </section>
+
+    <div class="sidelist">
+        <ul>
+            <li>Chiedi qui la Compilation Fossile:</li>
+            <li>
+                <p class="sidelist-items">ALMARE</p>
+                <p>Via Sassari 13</p>
+                <p>Torino</p>
+            </li>
+            <li>
+                <p class="sidelist-items">bruno</p>
+                <p>Dorsoduro 2729</p>
+                <p>Venezia</p>
+            </li>
+            <li>
+                <p class="sidelist-items">Libreria Tuba</p>
+                <p>Via del Pigneto 39A</p>
+                <p>Roma</p>
+            </li>
+            <li>
+                <p class="sidelist-items">Motelsalieri</p>
+                <p>Via Privata Passo Pordoi 6</p>
+                <p>Milano</p>
+            </li>
+            <li>
+                <p class="sidelist-items">VolumebK</p>
+                <p>Via Farini 69</p>
+                <p>Milano</p>
+            </li>
+            <li>
+                <p class="sidelist-items">Alessandra Simeoni</p>
+                <a href="mailto:posta@alessandrasimeoni.net">posta@alessandrasimeoni.net</a>
+                <p>Torino</p>
+            </li>
+            <li>
+                <p class="sidelist-items">Giulia Polenta</p>
+                <a href="mailto:hello@iampolenta.com">hello@iampolenta.com</a>
+                <p>Polverigi</p>
+            </li>
+            <li>
+                <p class="sidelist-items">Annamaria Ajmone</p>
+                <a href="mailto:annamaria.org@gmail.com">annamaria.org@gmail.com</a>
+                <p>Milano</p>
+            </li>
+        </ul>
+    </div>
 
     <footer>
         <p>© 2026 Annamaria Ajmone</p>
